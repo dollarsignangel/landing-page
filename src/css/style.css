@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: Roboto, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  justify-content: space-between;
+  min-height: 100dvh;
+  gap: 100px;
+}
+
+.top {
+  background-color: #1f2937;
+  color: whitesmoke;
+  padding-bottom: 60px;
+}
+
+.header {
+  padding: 20px;
+  margin-bottom: 60px;
+}
+
+.header .wrapper {
+  display: flex;
+  justify-content: space-around;
+}
+
+.header .logo {
+  font-size: 24px;
+  color: #f9faf8;
+}
+
+.header-links {
+  display: flex;
+  gap: 30px;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 0 60px;
+}
+
+.hero img {
+  width: 700px;
+  height: 200px;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+.hero .text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button {
+  border-radius: 4px;
+  background-color: #3882f6;
+  color: white;
+}
+
+.hero button {
+  align-self: flex-start;
+  border: 0;
+  padding: 5px 15px;
+}
+
+.information {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.information .wrapper h1 {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+  text-align: center;
+}
+
+.hero .text h1 {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+
+.action h2 {
+  text-align: left;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.hero .text p,
+.header-links {
+  font-size: 18px;
+  color: #e5e7eb;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul a {
+  text-decoration: none;
+  color: #e5e7eb;
+}
+
+.information .wrapper {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.information .wrapper .card {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.information .wrapper .box {
+  border: 3px solid blue;
+  border-radius: 4px;
+  width: 100px;
+  height: 100px;
+}
+
+.card .text {
+  width: 100px;
+}
+
+.quote {
+  padding: 60px 0;
+  background-color: #e5e7eb;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+}
+
+blockquote {
+  margin: 0;
+}
+
+figcaption {
+  text-align: right;
+}
+
+.action {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.action .wrapper {
+  background-color: #3882f6;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px 20px;
+  border-radius: 6px;
+  width: 70%;
+}
+
+.action .text {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  gap: 3px;
+}
+
+.action button {
+  border: 2px solid white;
+  flex-shrink: 0;
+  padding: 8px 20px;
+}
+
+footer {
+  background-color: #1f2937;
+  padding: 20px 0;
+  color: white;
+  text-align: center;
+}
